@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greyhound Data Test</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #1a1a1a; color: #fff; }
+        .meeting { margin: 20px 0; padding: 15px; background: #2a2a2a; border-radius: 8px; }
+        .race { margin: 10px 0; padding: 10px; background: #3a3a3a; border-radius: 5px; }
+        .dog { padding: 5px; margin: 5px 0; background: #4a4a4a; border-radius: 3px; }
+        .trap { display: inline-block; width: 30px; height: 30px; line-height: 30px; text-align: center; border-radius: 4px; margin-right: 10px; font-weight: bold; }
+        .trap-1 { background: #ef4444; }
+        .trap-2 { background: #3b82f6; }
+        .trap-3 { background: #fff; color: #000; }
+        .trap-4 { background: #000; color: #fff; }
+        .trap-5 { background: #f97316; }
+        .trap-6 { background: repeating-linear-gradient(45deg, #000, #000 10px, #fff 10px, #fff 20px); }
+    </style>
+</head>
+<body>
+    <h1>🐕 Greyhound Racecards</h1>
+    <div id="status">Loading...</div>
+    <div id="data"></div>
+    
+    <script>
+        fetch('http://localhost:3000/api/datasets/greyhound_races?season=2025/26')
+            .then(r => r.json())
+            .then(races => {
+                document.getElementById('status').innerHTML = `✅ Loaded ${races.length} races`;
+                
+                // Group by meeting
+                const meetings = {};
+                races.forEach(race => {
+                    const meeting = race.metadata?.meeting || 'Unknown';
+                    if (!meetings[meeting]) meetings[meeting] = [];
+                    meetings[meeting].push(race);
+                });
+                
+                // Render
+                let html = '';
+                Object.entries(meetings).forEach(([meeting, meetingRaces]) => {
+                    html += `<div class="meeting">
+                        <h2>🏁 ${meeting}</h2>`;
+                    
+                    meetingRaces.forEach(race => {
+                        html += `<div class="race">
+                            <h3>${race.name} - ${race.participants.length} Runners</h3>`;
+                        
+                        race.participants.forEach(dog => {
+                            const trap = dog.metadata?.trap || 0;
+                            html += `<div class="dog">
+                                <span class="trap trap-${trap}">${trap}</span>
+                                <strong>${dog.name}</strong> - 
+                                Trainer: ${dog.metadata?.trainer || 'Unknown'} - 
+                                Form: ${dog.metadata?.form || 'N/A'} - 
+                                Odds: ${dog.metadata?.odds || 'N/A'}
+                            </div>`;
+                        });
+                        
+                        html += `</div>`;
+                    });
+                    
+                    html += `</div>`;
+                });
+                
+                document.getElementById('data').innerHTML = html;
+            })
+            .catch(err => {
+                document.getElementById('status').innerHTML = `❌ Error: ${err.message}`;
+            });
+    </script>
+</body>
+</html>

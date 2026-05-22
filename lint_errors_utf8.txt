@@ -1,0 +1,514 @@
+﻿
+F:\Software Developement\Web Developement\openbet\betmax\app\api\resolve-stream\route.ts
+    5:1   error    Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+   18:9   error    Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+   41:19  warning  'response' is assigned a value but never used                                                                        @typescript-eslint/no-unused-vars
+  101:17  error    'meta' is never reassigned. Use 'const' instead                                                                      prefer-const
+  119:26  warning  'e' is defined but never used                                                                                        @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\app\arbitrage\page.tsx
+  28:18  warning  'e' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\app\error.tsx
+  20:59  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+F:\Software Developement\Web Developement\openbet\betmax\app\sports\[sportKey]\page.tsx
+  4:10  warning  'notFound' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\data\greyhound-meeting-view.tsx
+   3:41  warning  'CardTitle' is defined but never used     @typescript-eslint/no-unused-vars
+   5:24  warning  'Calendar' is defined but never used      @typescript-eslint/no-unused-vars
+   5:34  warning  'Clock' is defined but never used         @typescript-eslint/no-unused-vars
+   5:41  warning  'PawPrint' is defined but never used      @typescript-eslint/no-unused-vars
+  54:93  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\data\horse-meeting-view.tsx
+   8:11  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  16:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  38:65  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\data\league-table.tsx
+    5:10  warning  'Badge' is defined but never used         @typescript-eslint/no-unused-vars
+    7:10  warning  'ChevronDown' is defined but never used   @typescript-eslint/no-unused-vars
+    9:10  warning  'Button' is defined but never used        @typescript-eslint/no-unused-vars
+   19:11  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   28:54  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  104:54  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\data\stats-dashboard.tsx
+  19:10  warning  'Tabs' is defined but never used          @typescript-eslint/no-unused-vars
+  19:16  warning  'TabsContent' is defined but never used   @typescript-eslint/no-unused-vars
+  19:29  warning  'TabsList' is defined but never used      @typescript-eslint/no-unused-vars
+  19:39  warning  'TabsTrigger' is defined but never used   @typescript-eslint/no-unused-vars
+  27:52  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  64:18  warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\data\team-form-view.tsx
+  5:20  warning  'MapPin' is defined but never used        @typescript-eslint/no-unused-vars
+  8:11  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\events\event-header.tsx
+  3:27  warning  'MapPin' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\events\event-intel-panel.tsx
+    4:18   warning  'Users' is defined but never used         @typescript-eslint/no-unused-vars
+    4:25   warning  'Star' is defined but never used          @typescript-eslint/no-unused-vars
+   15:40   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  102:113  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  112:116  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  119:132  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\events\market-comparison.tsx
+  5:10  warning  'Button' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\cricket-highlights.tsx
+   9:47  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-explicit-any
+  14:51  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-explicit-any
+  26:13  error  Error: Avoid constructing JSX within try/catch
+
+React does not immediately render components when JSX is rendered, so any errors from this component will not be caught by the try/catch. To catch errors in rendering a given component, wrap that component in an error boundary. (https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\cricket-highlights.tsx:26:13
+  24 |
+  25 |         return (
+> 26 |             <section className="py-8 bg-muted/30">
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 27 |                 <div className="container">
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 28 |                     <div className="mb-6 flex items-center justify-between">
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 67 |                 </div>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 68 |             </section>
+     | ^^^^^^^^^^^^^^^^^^^^^^^ Avoid constructing JSX within try/catch
+  69 |         )
+  70 |     } catch (error) {
+  71 |         console.error('[CricketHighlights] Error fetching data:', error)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  react-hooks/error-boundaries
+  27:17  error  Error: Avoid constructing JSX within try/catch
+
+React does not immediately render components when JSX is rendered, so any errors from this component will not be caught by the try/catch. To catch errors in rendering a given component, wrap that component in an error boundary. (https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\cricket-highlights.tsx:27:17
+  25 |         return (
+  26 |             <section className="py-8 bg-muted/30">
+> 27 |                 <div className="container">
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 28 |                     <div className="mb-6 flex items-center justify-between">
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |                         <h2 className="text-2xl font-bold tracking-tight flex items-center gap-2">
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 66 |                     </div>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 67 |                 </div>
+     | ^^^^^^^^^^^^^^^^^^^^^^^ Avoid constructing JSX within try/catch
+  68 |             </section>
+  69 |         )
+  70 |     } catch (error) {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-hooks/error-boundaries
+  28:21  error  Error: Avoid constructing JSX within try/catch
+
+React does not immediately render components when JSX is rendered, so any errors from this component will not be caught by the try/catch. To catch errors in rendering a given component, wrap that component in an error boundary. (https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\cricket-highlights.tsx:28:21
+  26 |             <section className="py-8 bg-muted/30">
+  27 |                 <div className="container">
+> 28 |                     <div className="mb-6 flex items-center justify-between">
+     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 29 |                         <h2 className="text-2xl font-bold tracking-tight flex items-center gap-2">
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 30 |                             <Activity className="h-6 w-6" />
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 31 |                             Cricket Matches
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 32 |                         </h2>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 33 |                     </div>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^ Avoid constructing JSX within try/catch
+  34 |                     <div className="grid gap-4 md:grid-cols-2">
+  35 |                         {displayMatches.map((match: any, idx: number) => (
+  36 |                             <Card key={idx} className="hover:shadow-md transition-shadow">  react-hooks/error-boundaries
+  29:25  error  Error: Avoid constructing JSX within try/catch
+
+React does not immediately render components when JSX is rendered, so any errors from this component will not be caught by the try/catch. To catch errors in rendering a given component, wrap that component in an error boundary. (https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\cricket-highlights.tsx:29:25
+  27 |                 <div className="container">
+  28 |                     <div className="mb-6 flex items-center justify-between">
+> 29 |                         <h2 className="text-2xl font-bold tracking-tight flex items-center gap-2">
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 30 |                             <Activity className="h-6 w-6" />
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 31 |                             Cricket Matches
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 32 |                         </h2>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Avoid constructing JSX within try/catch
+  33 |                     </div>
+  34 |                     <div className="grid gap-4 md:grid-cols-2">
+  35 |                         {displayMatches.map((match: any, idx: number) => (                                                                                                                                                                                                                                                                                                                                                                                                                                     react-hooks/error-boundaries
+  30:29  error  Error: Avoid constructing JSX within try/catch
+
+React does not immediately render components when JSX is rendered, so any errors from this component will not be caught by the try/catch. To catch errors in rendering a given component, wrap that component in an error boundary. (https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\cricket-highlights.tsx:30:29
+  28 |                     <div className="mb-6 flex items-center justify-between">
+  29 |                         <h2 className="text-2xl font-bold tracking-tight flex items-center gap-2">
+> 30 |                             <Activity className="h-6 w-6" />
+     |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ Avoid constructing JSX within try/catch
+  31 |                             Cricket Matches
+  32 |                         </h2>
+  33 |                     </div>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     react-hooks/error-boundaries
+  34:21  error  Error: Avoid constructing JSX within try/catch
+
+React does not immediately render components when JSX is rendered, so any errors from this component will not be caught by the try/catch. To catch errors in rendering a given component, wrap that component in an error boundary. (https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\cricket-highlights.tsx:34:21
+  32 |                         </h2>
+  33 |                     </div>
+> 34 |                     <div className="grid gap-4 md:grid-cols-2">
+     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 35 |                         {displayMatches.map((match: any, idx: number) => (
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 36 |                             <Card key={idx} className="hover:shadow-md transition-shadow">
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 65 |                         ))}
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 66 |                     </div>
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^ Avoid constructing JSX within try/catch
+  67 |                 </div>
+  68 |             </section>
+  69 |         )                                                                                                                                                                                                                                                                                                                                                                                                                                                                          react-hooks/error-boundaries
+  35:53  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\featured-races.tsx
+  23:34  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  30:33  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  47:76  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+F:\Software Developement\Web Developement\openbet\betmax\components\home\soccer-highlights.tsx
+  15:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  38:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  67:69  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\live\live-dashboard.tsx
+   7:10  warning  'Badge' is defined but never used         @typescript-eslint/no-unused-vars
+   8:10  warning  'ArrowUpDown' is defined but never used   @typescript-eslint/no-unused-vars
+   9:10  warning  'StreamPlayer' is defined but never used  @typescript-eslint/no-unused-vars
+  10:10  warning  'StreamLink' is defined but never used    @typescript-eslint/no-unused-vars
+  20:56  warning  'Globe' is defined but never used         @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\odds\betting-dashboard.tsx
+  14:5   warning  'Target' is defined but never used        @typescript-eslint/no-unused-vars
+  16:5   warning  'Clock' is defined but never used         @typescript-eslint/no-unused-vars
+  19:5   warning  'Filter' is defined but never used        @typescript-eslint/no-unused-vars
+  93:50  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\components\odds\odds-table.tsx
+    2:10  warning  'ArrowRight' is defined but never used                           @typescript-eslint/no-unused-vars
+    2:22  warning  'Clock' is defined but never used                                @typescript-eslint/no-unused-vars
+    2:29  warning  'Trophy' is defined but never used                               @typescript-eslint/no-unused-vars
+    6:10  warning  'cn' is defined but never used                                   @typescript-eslint/no-unused-vars
+   14:44  warning  'showLeague' is assigned a value but never used                  @typescript-eslint/no-unused-vars
+   52:40  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  107:54  warning  'e' is defined but never used                                    @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\sports\sport-content.tsx
+   6:10  warning  'StreamsTab' is defined but never used  @typescript-eslint/no-unused-vars
+  17:40  warning  'sportTitle' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\sports\sport-sidebar.tsx
+  1:8   warning  'Link' is defined but never used        @typescript-eslint/no-unused-vars
+  4:10  warning  'ScrollArea' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\streams\event-card.tsx
+   4:10  warning  'Badge' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+  35:29  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  45:37  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  47:37  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  64:37  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  66:37  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+F:\Software Developement\Web Developement\openbet\betmax\components\streams\stream-list.tsx
+   6:5   warning  'Tv' is defined but never used                                   @typescript-eslint/no-unused-vars
+   8:5   warning  'CheckCircle2' is defined but never used                         @typescript-eslint/no-unused-vars
+  60:69  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+F:\Software Developement\Web Developement\openbet\betmax\components\streams\stream-player.tsx
+   5:35  warning  'Move' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  17:40  warning  'allStreams' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+  17:77  warning  'onSwitchStream' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unused-vars
+  37:13  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+F:\Software Developement\Web Developement\openbet\betmax\components\streams\stream-player.tsx:37:13
+  35 |             const w = Math.min(window.innerWidth * 0.9, 900)
+  36 |             const h = (w * 9) / 16
+> 37 |             setSize({ width: w, height: h })
+     |             ^^^^^^^ Avoid calling setState() directly within an effect
+  38 |             setPosition({
+  39 |                 x: (window.innerWidth - w) / 2,
+  40 |                 y: (window.innerHeight - h) / 2  react-hooks/set-state-in-effect
+
+F:\Software Developement\Web Developement\openbet\betmax\components\streams\streams-tab.tsx
+   6:10  warning  'Button' is defined but never used       @typescript-eslint/no-unused-vars
+   7:10  warning  'ChevronDown' is defined but never used  @typescript-eslint/no-unused-vars
+   7:23  warning  'ChevronUp' is defined but never used    @typescript-eslint/no-unused-vars
+   7:38  warning  'Trophy' is defined but never used       @typescript-eslint/no-unused-vars
+   7:46  warning  'Swords' is defined but never used       @typescript-eslint/no-unused-vars
+   7:54  warning  'Activity' is defined but never used     @typescript-eslint/no-unused-vars
+   7:64  warning  'Target' is defined but never used       @typescript-eslint/no-unused-vars
+   7:72  warning  'Flame' is defined but never used        @typescript-eslint/no-unused-vars
+   7:79  warning  'PlayCircle' is defined but never used   @typescript-eslint/no-unused-vars
+   7:91  warning  'Globe' is defined but never used        @typescript-eslint/no-unused-vars
+   7:98  warning  'Zap' is defined but never used          @typescript-eslint/no-unused-vars
+   8:10  warning  'cn' is defined but never used           @typescript-eslint/no-unused-vars
+  19:38  warning  'sportTitle' is defined but never used   @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\components\ui\input.tsx
+  5:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+F:\Software Developement\Web Developement\openbet\betmax\inspect_ts.js
+  1:19  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\api.ts
+  73:14  warning  'e' is defined but never used  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\data\dataset-vault.ts
+  10:43  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  29:18  warning  'error' is defined but never used         @typescript-eslint/no-unused-vars
+  42:18  warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\data\intelligence.ts
+   36:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   36:76  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   46:22  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  102:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  113:65  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\data\kaggle-importer.ts
+   2:34  warning  'Ranking' is defined but never used       @typescript-eslint/no-unused-vars
+  14:48  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  42:46  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  45:62  warning  'i' is defined but never used             @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\odds-api.ts
+  26:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  39:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  43:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  46:62  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  77:60  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  90:63  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  94:63  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  97:70  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\real-games-scraper.ts
+  27:71  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  29:77  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  30:77  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\betting-scraper.ts
+    2:10  warning  'getRealisticTeams' is defined but never used  @typescript-eslint/no-unused-vars
+   63:22  warning  'e' is defined but never used                  @typescript-eslint/no-unused-vars
+   68:32  error    Unexpected any. Specify a different type       @typescript-eslint/no-explicit-any
+  164:30  warning  'e' is defined but never used                  @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\browser-manager.ts
+   5:1   error  Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+  34:15  error  Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\core\base-scraper.ts
+    4:24  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   79:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  112:18  warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\core\scrape-queue.ts
+  11:16  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  30:69  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  49:80  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\gamestrend.ts
+   18:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   81:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  116:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\cricket-scraper.ts
+  21:19  warning  'apiDataPromise' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  21:48  error    Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  22:32  error    Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  37:34  warning  'e' is defined but never used                        @typescript-eslint/no-unused-vars
+  57:32  error    Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+  60:23  warning  'cards' is assigned a value but never used           @typescript-eslint/no-unused-vars
+  67:45  warning  'index' is defined but never used                    @typescript-eslint/no-unused-vars
+  79:31  warning  'scores' is assigned a value but never used          @typescript-eslint/no-unused-vars
+  88:30  warning  'e' is defined but never used                        @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\f1-footybite-scraper.ts
+   26:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  126:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\f1-scraper.ts
+  62:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\greyhound-stream-scraper.ts
+   26:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  150:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\greyhounds-scraper.ts
+   32:26  warning  'e' is defined but never used               @typescript-eslint/no-unused-vars
+   40:62  warning  'dStr' is defined but never used            @typescript-eslint/no-unused-vars
+   94:39  warning  'cards' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  160:33  error    Unexpected any. Specify a different type    @typescript-eslint/no-explicit-any
+  176:25  error    Unexpected any. Specify a different type    @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\horse-scraper.ts
+  21:32  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  29:50  warning  'j' is defined but never used             @typescript-eslint/no-unused-vars
+  55:25  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\horseracing-scraper.ts
+   26:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  157:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\motogp-scraper.ts
+   23:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   98:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  119:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  152:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\nba-scraper.ts
+   25:30  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   95:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  116:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  149:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  170:32  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  173:36  warning  'index' is defined but never used         @typescript-eslint/no-unused-vars
+  206:25  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\nfl-scraper.ts
+   23:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   93:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  114:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  147:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\pga-scraper.ts
+  17:19  warning  'hasLeaderboard' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  21:21  error    Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\pl-scraper.ts
+  64:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\skynews-scraper.ts
+   23:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   73:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   94:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  143:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\soccer-free-scraper.ts
+   23:30  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   75:30  warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+  127:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  148:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  211:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\soccer-scraper.ts
+   28:32  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   68:27  warning  'gd' is assigned a value but never used   @typescript-eslint/no-unused-vars
+  115:40  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  149:44  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  152:43  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  164:25  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\sportsurge-scraper.ts
+   20:45  warning  'baseUrl' is defined but never used       @typescript-eslint/no-unused-vars
+   21:30  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   71:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   92:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  127:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\streameast-scraper.ts
+   23:30  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   82:30  warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+  128:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  149:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  211:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\tapology-scraper.ts
+    4:13  warning  'path' is defined but never used                @typescript-eslint/no-unused-vars
+   77:29  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+   93:21  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  130:18  warning  'e' is defined but never used                   @typescript-eslint/no-unused-vars
+  160:29  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  177:26  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  199:44  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  211:62  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  232:37  error    'val' is never reassigned. Use 'const' instead  prefer-const
+  245:32  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  293:18  warning  'e' is defined but never used                   @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\implementations\ufc-scraper.ts
+  21:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  59:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\index.ts
+   26:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  155:69  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\oddspedia-scraper.ts
+  11:5   error    Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+  34:28  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  62:26  warning  'e' is defined but never used                                                                                        @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\oddsportal-scraper.ts
+    3:10  warning  'ArbitrageOpportunity' is defined but never used  @typescript-eslint/no-unused-vars
+   27:18  warning  'e' is defined but never used                     @typescript-eslint/no-unused-vars
+   33:28  error    Unexpected any. Specify a different type          @typescript-eslint/no-explicit-any
+  106:26  warning  'e' is defined but never used                     @typescript-eslint/no-unused-vars
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\papashd.ts
+   17:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   51:53  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   52:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   71:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  115:53  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  116:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  132:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  170:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  186:28  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  188:35  warning  'i' is defined but never used             @typescript-eslint/no-unused-vars
+  225:21  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\test-scrapers.ts
+  31:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\scrapers\totalsportek.ts
+   31:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   87:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  116:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\lib\types\data-schema.ts
+  15:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  17:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  74:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  76:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\scripts\verify-tapology.ts
+  27:66  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  28:65  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  29:64  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+F:\Software Developement\Web Developement\openbet\betmax\tailwind.config.js
+  85:13  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+F:\Software Developement\Web Developement\openbet\betmax\test_scrape.js
+  1:19  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+  2:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+Γ£û 254 problems (158 errors, 96 warnings)
+  2 errors and 0 warnings potentially fixable with the `--fix` option.
+
